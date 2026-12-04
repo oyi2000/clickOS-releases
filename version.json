@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "3.5.2",
+  "versionCode": 40,
+  "versionName": "3.5.3",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Corrección del widget del tiempo: icono más grande, ciudad y estado visibles junto al saludo"
+  "changelog": "Tiempo: luna redibujada y texto temperatura/ciudad/estado en una sola línea"
 }
