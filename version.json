@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "3.4.9",
+  "versionCode": 37,
+  "versionName": "3.5.0",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Solución de solapamiento de Ajustes al hacer scroll, soporte para presentaciones PowerPoint (.ppt, .pptx, .pps, .odp) y navegación Atrás 100% estable en el explorador"
+  "changelog": "Rediseño ClickOS Obsidian Glass, identidad de marca unificada, icono vectorial del tiempo (día/noche) y mejoras de velocidad y fluidez"
 }
