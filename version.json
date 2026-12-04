@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "3.5.0",
+  "versionCode": 38,
+  "versionName": "3.5.1",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Rediseño ClickOS Obsidian Glass, identidad de marca unificada, icono vectorial del tiempo (día/noche) y mejoras de velocidad y fluidez"
+  "changelog": "Rediseño ClickOS: tiempo junto al saludo, contraste en modo claro, sin tinte azul, tarjeta Guía TV, EPG corregida, nuevo icono wifi y textos largos en ticker"
 }
