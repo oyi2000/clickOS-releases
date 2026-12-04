@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "3.5.1",
+  "versionCode": 39,
+  "versionName": "3.5.2",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Rediseño ClickOS: tiempo junto al saludo, contraste en modo claro, sin tinte azul, tarjeta Guía TV, EPG corregida, nuevo icono wifi y textos largos en ticker"
+  "changelog": "Corrección del widget del tiempo: icono más grande, ciudad y estado visibles junto al saludo"
 }
