@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "3.5.3",
+  "versionCode": 41,
+  "versionName": "3.5.4",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Tiempo: luna redibujada y texto temperatura/ciudad/estado en una sola línea"
+  "changelog": "Diseño renovado en inicio y ajustes, carga más ligera y corrección de fondos y de apps recién instaladas que no aparecían"
 }
