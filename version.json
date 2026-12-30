@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "3.5.4",
+  "versionCode": 42,
+  "versionName": "3.6.0",
   "downloadUrl": "https://raw.githubusercontent.com/oyi2000/clickOS-releases/main/ClickOS.apk",
-  "changelog": "Diseño renovado en inicio y ajustes, carga más ligera y corrección de fondos y de apps recién instaladas que no aparecían"
+  "changelog": "Nuevo diseño completo: Inicio, Tele, Apps, guía y ajustes. Fila Ahora en la tele, temporizador de apagado y avisos de programas. Reproductor IPTV renovado: OK abre la lista, mantener OK marca favorito, izquierda vuelve al canal anterior y reintento automático si se corta la señal."
 }
